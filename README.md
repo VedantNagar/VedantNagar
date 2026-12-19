@@ -1,5 +1,4 @@
-<h1 align="center">Hi 👋, I'm Vedant Nagar</h1>
-<h3 align="center">Computer Engineering Student from New Delhi , India</h3>
+<h1 align="center">hey, I am Vedant!</h1>
 
 <h3 align="left">My Profiles:</h3>
 <p align="left">
